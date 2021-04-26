@@ -1,0 +1,13 @@
+15. BMS
+15.1 Introduction to BMS
+•	Brainstorm: Without looking at the materials, tell me what systems in a building can be managed remotely (not necessarily wirelessly) 
+•	What about these systems can you control remotely? Timing, frequency, scope, intensity
+•	What pain and suffering can occur if badguys takeover the BMS sub system?
+15.2 Common BMS Hardware and Controls
+•	Matching exercise: What kinds of devices would you need to control the components of these systems?
+•	How do you collect information from these devices?
+•	What kind of interface would you like? GUI or CLI? What kind of information would you want to monitor?
+15.3 BMS Protocols
+•	What is a protocol? An agreed-upon set of rules for communication
+•	Why do we have protocols?
+•	Minute paper: Write down at least one advantage and one disadvantage of a device that is built to comply with a protocol.
